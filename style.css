@@ -473,3 +473,16 @@ body.light .nav-shell.open .nav-link.active{
   object-fit: cover;
   border-radius: 50%;
 }
+
+
+/* Responsive work/showreel section */
+.work-section{align-items:center}
+.showreel-card{width:min(100%,1040px);margin:0 auto;padding:16px;border-radius:26px}
+.showreel-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:17px;background:#000}
+.showreel-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.showreel-caption{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:22px 12px 10px}
+.showreel-caption h3{font:700 25px Outfit,sans-serif;margin:7px 0}
+.showreel-caption p{color:var(--muted);margin:0;line-height:1.6}
+.showreel-caption .section-kicker{margin-bottom:4px}
+@media(max-width:800px){.showreel-card{padding:10px;border-radius:20px}.showreel-caption{align-items:flex-start;flex-direction:column;padding:18px 8px 8px}.showreel-caption h3{font-size:22px}.showreel-caption .primary-btn{padding:14px 18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
