@@ -429,3 +429,32 @@ body.light .nav-shell.open .nav-link.active{
     transform: scale(.72) !important;
   }
 }
+
+
+/* Final phone layout: place the software card completely below the portrait. */
+@media (max-width: 800px) {
+  .hero-visual {
+    overflow: visible !important;
+    margin-bottom: 124px !important;
+  }
+  .hero-visual .software-card {
+    top: auto !important;
+    right: 4% !important;
+    bottom: -112px !important;
+    left: auto !important;
+    transform: none !important;
+    transform-origin: center !important;
+    z-index: 8 !important;
+  }
+}
+@media (max-width: 430px) {
+  .hero-visual {
+    margin-bottom: 120px !important;
+  }
+  .hero-visual .software-card {
+    right: 3% !important;
+    bottom: -108px !important;
+    transform: scale(.92) !important;
+    transform-origin: top right !important;
+  }
+}
