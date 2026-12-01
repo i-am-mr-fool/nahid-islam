@@ -458,3 +458,18 @@ body.light .nav-shell.open .nav-link.active{
     transform-origin: top right !important;
   }
 }
+
+/* NS logo in the contact call-to-action badge */
+.contact-orbit {
+  width: 88px;
+  height: 88px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.contact-orbit img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
