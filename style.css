@@ -547,3 +547,123 @@ body.light .nav-shell.open .nav-link.active{
     transition: none !important;
   }
 }
+
+/* ==========================================================
+   GLOBAL MOTION POLISH — smooth interactions across the site
+   ========================================================== */
+:root {
+  --motion-ease: cubic-bezier(.22, 1, .36, 1);
+  --motion-fast: 260ms;
+  --motion-medium: 480ms;
+}
+
+/* Consistent easing for all common interactive elements. */
+a, button, input, textarea, select,
+.nav-icon, .brand-mark, .role-pill, .skill,
+.project-art, .project-art::before, .project-art::after,
+.tool-icon, .adobe, .software-row, .portrait-photo,
+.portrait-orbit, .portrait-glow, .signature,
+.contact-panel, .showreel-card, .showreel-frame,
+footer, .side-dots span {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity, filter;
+  transition-duration: var(--motion-fast);
+  transition-timing-function: var(--motion-ease);
+}
+
+/* Gentle lift and depth: no sudden jumps. */
+.about-card, .skills-card, .tool-card, .project-card,
+.contact-panel, .showreel-card, .software-card, .role-pill,
+.contact-strip, .skill, .glass-card {
+  transition: transform var(--motion-medium) var(--motion-ease),
+              border-color var(--motion-medium) var(--motion-ease),
+              box-shadow var(--motion-medium) var(--motion-ease),
+              background-color var(--motion-medium) var(--motion-ease);
+}
+.about-card:hover, .skills-card:hover, .contact-panel:hover,
+.showreel-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(120,245,139,.38);
+  box-shadow: 0 24px 65px rgba(0,0,0,.22), 0 0 28px rgba(120,245,139,.07);
+}
+.role-pill:hover, .contact-strip:hover, .skill:hover {
+  transform: translateY(-3px);
+  border-color: rgba(120,245,139,.38);
+}
+
+/* Images and artwork respond smoothly to pointer hover. */
+.project-art img, .project-art video,
+.portrait-photo, .tool-icon, .adobe {
+  transition: transform 650ms var(--motion-ease), filter 500ms var(--motion-ease);
+}
+.project-card:hover .project-art img,
+.project-card:hover .project-art video { transform: scale(1.045); }
+.tool-card:hover .tool-icon, .software-row:hover .adobe {
+  transform: translateY(-3px) rotate(-4deg) scale(1.06);
+  filter: brightness(1.12);
+}
+
+/* All links and icon buttons get a soft focus/hover response. */
+a:focus-visible, button:focus-visible,
+input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+  transition: outline-offset var(--motion-fast) var(--motion-ease), box-shadow var(--motion-fast) var(--motion-ease);
+}
+button:active, .primary-btn:active, .secondary-btn:active,
+.talk-btn:active, .mail-button:active { transform: scale(.97); }
+
+/* Smooth theme changes for the entire page. */
+body, .site-header, .nav-shell, .nav-link, .section,
+.about-card, .skills-card, .tool-card, .project-card,
+.contact-panel, .showreel-card, .contact-strip, footer {
+  transition: background-color 420ms var(--motion-ease),
+              color 420ms var(--motion-ease),
+              border-color 420ms var(--motion-ease),
+              box-shadow 420ms var(--motion-ease);
+}
+
+/* Soft entrance for the whole page; scroll-reveal continues section-by-section. */
+@keyframes pageContentIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.site-header { animation: pageContentIn 700ms var(--motion-ease) both; }
+.section.active-section { animation: sectionIn 760ms var(--motion-ease) both; }
+
+/* Mobile menu opens and closes with a gentle slide/fade. */
+@media (max-width: 800px) {
+  .nav-shell {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-9px) scale(.985);
+    transform-origin: top center;
+    transition: opacity 280ms var(--motion-ease),
+                transform 360ms var(--motion-ease),
+                visibility 360ms;
+  }
+  .nav-shell.open {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+  }
+  .nav-shell.open .nav-link { animation: menuItemIn 420ms var(--motion-ease) both; }
+  .nav-shell.open .nav-link:nth-of-type(2) { animation-delay: 35ms; }
+  .nav-shell.open .nav-link:nth-of-type(3) { animation-delay: 70ms; }
+  .nav-shell.open .nav-link:nth-of-type(4) { animation-delay: 105ms; }
+  .nav-shell.open .nav-link:nth-of-type(5) { animation-delay: 140ms; }
+}
+@keyframes menuItemIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Respect visitors who request reduced motion and keep mobile rendering light. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
