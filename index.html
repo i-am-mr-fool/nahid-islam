@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020d17">
+  <meta name="description" content="Md. Nahid Islam — Video Editor and Motion Graphic Designer.">
+  <title>Md. Nahid Islam | Video Editor & Motion Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="ambient ambient-three"></div>
+  <div class="page-progress" id="pageProgress"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Nahid Studio home">
+      <!-- Replace this NS text with your uploaded logo image when ready. -->
+      <span class="brand-mark">N<span>S</span></span>
+    </a>
+    <nav class="nav-shell" aria-label="Main navigation">
+      <span class="nav-slider" id="navSlider"></span>
+      <button class="nav-link active" data-target="home"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
+      <button class="nav-link" data-target="about"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2z"/></svg><span>About</span></button>
+      <button class="nav-link" data-target="explore"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="m14.2 9.8 4.3-4.3"/></svg><span>Explore</span></button>
+      <button class="nav-link" data-target="projects"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 9h18"/></svg><span>Project</span></button>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch theme" title="Switch theme"><span id="themeIcon">☼</span></button>
+      <button class="talk-btn" data-target="contact">Let's Talk <span>➤</span></button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero active-section" id="home">
+      <div class="hero-copy">
+        <div class="role-pill"><i></i> Video Editor <b>•</b> Motion Graphic Designer</div>
+        <p class="eyebrow">CREATIVE PORTFOLIO</p>
+        <h1>Md. Nahid <span>Islam</span></h1>
+        <div class="tagline">E d i t <b>·</b> C r e a t e <b>·</b> I n s p i r e</div>
+        <p class="intro">I’m a video editor who turns ideas<br class="desktop-break"> into visually stunning stories.</p>
+        <div class="hero-buttons">
+          <button class="primary-btn" data-target="projects"><span class="play">▶</span> Explore My Work</button>
+          <button class="secondary-btn" data-target="about"><span>♙</span> About Me</button>
+        </div>
+        <div class="contact-strip">
+          <span>⌖ <small>Bogura, Bangladesh</small></span><i></i>
+          <a href="mailto:mdnahidislam141894@gmail.com">✉ <small>mdnahidislam141894@gmail.com</small></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-orbit"></div>
+        <div class="portrait-glow"></div>
+        <div class="portrait-placeholder" id="portraitPlaceholder">
+          <img class="portrait-photo" src="assets/portrait.jpeg" alt="Portrait of Md. Nahid Islam">
+        </div>
+        <div class="software-card glass-card">
+          <div class="software-row"><b class="adobe pr">Pr</b><span>Premiere Pro</span></div>
+          <div class="software-row"><b class="adobe ae">Ae</b><span>After Effects</span></div>
+        </div>
+        <div class="signature">Dream Big<br> Edit Better <i></i></div>
+      </div>
+      <div class="side-dots"><span class="selected"></span><span></span><span></span><span></span></div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-heading"><span class="section-kicker">A LITTLE INTRODUCTION</span><h2>About <em>Me</em></h2><p>Turning ideas into visuals that connect, move and inspire.</p></div>
+      <div class="about-grid">
+        <div class="about-card glass-card"><span class="big-quote">“</span><h3>Hey, I’m Nahid.</h3><p>I’m an aspiring video editor and motion graphics creator from Bogura, Bangladesh. I enjoy shaping raw footage into engaging stories through thoughtful pacing, sound, typography and visual details.</p><p>I'm continuously learning and improving my craft with Adobe Premiere Pro and After Effects.</p><button class="text-link" data-target="contact">Let's create something <span>↗</span></button></div>
+        <div class="skills-card glass-card"><h3>What I do</h3><div class="skill"><div><span>Video Editing</span><small>Storytelling · pacing · sound</small></div><b>01</b></div><div class="skill"><div><span>Motion Graphics</span><small>Animated typography · transitions</small></div><b>02</b></div><div class="skill"><div><span>Short-form Content</span><small>Reels · Shorts · social videos</small></div><b>03</b></div><div class="skill"><div><span>Visual Storytelling</span><small>Creative direction · rhythm</small></div><b>04</b></div></div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="explore">
+      <div class="section-heading"><span class="section-kicker">MY CREATIVE TOOLKIT</span><h2>Explore <em>My Skills</em></h2><p>The tools and techniques I use to bring creative ideas to life.</p></div>
+      <div class="explore-grid">
+        <article class="tool-card glass-card"><div class="tool-icon premiere">Pr</div><h3>Adobe Premiere Pro</h3><p>Editing, storytelling, beat sync, speed ramping and sound design.</p><span class="tool-status"><i></i> Currently learning</span></article>
+        <article class="tool-card glass-card"><div class="tool-icon after">Ae</div><h3>Adobe After Effects</h3><p>Motion graphics, animated text, visual effects and transitions.</p><span class="tool-status"><i></i> Currently learning</span></article>
+        <article class="tool-card glass-card"><div class="tool-icon type">T</div><h3>Creative Design</h3><p>Dynamic typography, composition and visual storytelling.</p><span class="tool-status"><i></i> Building skills</span></article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="projects">
+      <div class="section-heading"><span class="section-kicker">SELECTED WORK</span><h2>Featured <em>Projects</em></h2><p>A space for my edits, experiments and creative projects.</p></div>
+      <div class="project-grid">
+        <article class="project-card glass-card"><div class="project-art art-one"><span>01</span><b>VIDEO<br>EDITING</b><i>▶</i></div><div class="project-info"><div><h3>Story-driven Edit</h3><p>Video Editing · Cinematic</p></div><span class="project-arrow">↗</span></div></article>
+        <article class="project-card glass-card"><div class="project-art art-two"><span>02</span><b>MOTION<br>DESIGN</b><i>✳</i></div><div class="project-info"><div><h3>Motion Experiments</h3><p>After Effects · Typography</p></div><span class="project-arrow">↗</span></div></article>
+        <article class="project-card glass-card"><div class="project-art art-three"><span>03</span><b>SHORT<br>FORM</b><i>◉</i></div><div class="project-info"><div><h3>Social Media Content</h3><p>Reels · Shorts · Social</p></div><span class="project-arrow">↗</span></div></article>
+      </div>
+      <p class="project-note">Replace these sample project cards with your real work and video links in <code>script.js</code>.</p>
+    </section>
+
+    <section class="section content-section contact-section" id="contact">
+      <div class="section-heading contact-heading">
+        <span class="section-kicker">HAVE A PROJECT IN MIND?</span>
+        <h2>Let's <em>Talk</em></h2>
+        <p>Have an idea, a project, or simply want to connect? I’d love to hear from you.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-panel glass-card">
+          <div class="contact-main">
+            <span class="contact-label">YOUR NEXT PROJECT STARTS HERE</span>
+            <h3>Let’s make something<br><em>worth watching.</em></h3>
+            <p class="contact-description">For video editing, motion design, or creative collaborations, send me a message and tell me what you have in mind.</p>
+            <a class="email-large" href="mailto:mdnahidislam141894@gmail.com">mdnahidislam141894@gmail.com <span>↗</span></a>
+          </div>
+          <div class="contact-action">
+            <div class="contact-orbit" aria-hidden="true"><span>✳</span></div>
+            <span class="action-caption">HAVE AN IDEA?</span>
+            <a class="primary-btn mail-button" href="mailto:mdnahidislam141894@gmail.com?subject=Project%20Inquiry%20-%20Portfolio%20Contact&amp;body=Hello%20Nahid%2C%0D%0A%0D%0AI%20would%20like%20to%20discuss%20a%20project%20with%20you.%0D%0A%0D%0AProject%20details%3A%0D%0A%0D%0AName%3A%0D%0AContact%3A%0D%0A%0D%0AThank%20you." aria-label="Email Nahid about a project" title="Send a project inquiry to mdnahidislam141894@gmail.com">Start a Conversation <span aria-hidden="true">↗</span></a>
+            <small>Opens your email app</small>
+          </div>
+        </div>
+        <div class="contact-meta">
+          <div class="meta-item"><span class="meta-icon">⌖</span><div><small>BASED IN</small><strong>Bogura, Bangladesh</strong></div></div>
+          <div class="meta-item"><span class="meta-icon">✉</span><div><small>EMAIL</small><a href="mailto:mdnahidislam141894@gmail.com">mdnahidislam141894@gmail.com</a></div></div>
+          <div class="meta-item"><span class="meta-icon">◷</span><div><small>BEST WAY TO REACH ME</small><strong>Email for project inquiries</strong></div></div>
+        </div>
+      </div>
+      <footer><span>© <span id="year"></span> Md. Nahid Islam</span><span>Designed with <i>♥</i> and creativity.</span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
