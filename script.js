@@ -55,27 +55,24 @@ themeToggle.addEventListener('click',()=>{
   updateThemeIcon();
 });
 document.getElementById('year').textContent=new Date().getFullYear();
-window.addEventListener('scroll',()=>{
-  const max=document.documentElement.scrollHeight-window.innerHeight;
-  document.getElementById('pageProgress').style.width=(max>0?window.scrollY/max*100:0)+'%';
-},{passive:true});
-
-// Scroll-reactive logo scale eases back to its normal size after each scroll movement.
-let logoScrollTimer;
-const brand=document.querySelector('.brand');
-window.addEventListener('scroll',()=>{
-  const now=window.scrollY;
-  brand.style.transform=`scale(${now>10?1.08:1})`;
-  brand.style.transition='transform .45s cubic-bezier(.2,.8,.2,1)';
-  clearTimeout(logoScrollTimer);
-  logoScrollTimer=setTimeout(()=>brand.style.transform='scale(1)',180);
-},{passive:true});
+// Keep scroll work lightweight: update the progress bar at most once per frame.
+let scrollFramePending = false;
+const progressBar = document.getElementById('pageProgress');
+window.addEventListener('scroll', () => {
+  if (scrollFramePending) return;
+  scrollFramePending = true;
+  requestAnimationFrame(() => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + '%';
+    scrollFramePending = false;
+  });
+}, { passive: true });
 
 
 // Reveal each main section smoothly as it enters the viewport.
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reduceMotion && 'IntersectionObserver' in window) {
-  const revealTargets = document.querySelectorAll('.section > *');
+  const revealTargets = document.querySelectorAll('.section > *:not(.hero-visual)');
   revealTargets.forEach((element, index) => {
     element.classList.add('scroll-reveal');
     element.style.transitionDelay = `${Math.min(index % 3, 2) * 90}ms`;

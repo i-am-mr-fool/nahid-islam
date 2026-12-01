@@ -375,3 +375,38 @@ body.light .nav-shell.open .nav-link.active{
     will-change: auto;
   }
 }
+
+
+/* Mobile performance: keep the hero portrait visually steady and cheap to paint. */
+@media (max-width: 800px) {
+  .hero-visual,
+  .hero-visual.scroll-reveal,
+  .hero-visual.scroll-reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+
+  .portrait-photo {
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+    filter: none !important;
+    object-fit: cover !important;
+    backface-visibility: hidden;
+  }
+
+  .portrait-glow {
+    filter: none !important;
+    opacity: .55;
+  }
+
+  .portrait-orbit {
+    box-shadow: none !important;
+  }
+
+  .software-card {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
