@@ -486,3 +486,64 @@ body.light .nav-shell.open .nav-link.active{
 .showreel-caption .section-kicker{margin-bottom:4px}
 @media(max-width:800px){.showreel-card{padding:10px;border-radius:20px}.showreel-caption{align-items:flex-start;flex-direction:column;padding:18px 8px 8px}.showreel-caption h3{font-size:22px}.showreel-caption .primary-btn{padding:14px 18px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Smooth, deliberate hover feedback across navigation and interactive options */
+.nav-link,
+.theme-toggle,
+.mobile-menu,
+.talk-btn,
+.primary-btn,
+.secondary-btn,
+.text-link,
+.project-arrow,
+.contact-strip a,
+.meta-item a,
+.mail-button,
+.tool-card,
+.project-card,
+.about-card,
+.skills-card,
+.glass-card {
+  transition:
+    color .28s ease,
+    background-color .28s ease,
+    border-color .28s ease,
+    box-shadow .35s ease,
+    transform .35s cubic-bezier(.2,.8,.2,1),
+    opacity .28s ease;
+}
+
+.nav-link:hover {
+  color: var(--green);
+  transform: translateY(-2px);
+}
+.nav-link.active:hover { color: #dfffe5; }
+.theme-toggle:hover,
+.mobile-menu:hover {
+  transform: translateY(-2px) rotate(5deg);
+  border-color: rgba(120,245,139,.55);
+  box-shadow: 0 7px 22px rgba(80,245,123,.14);
+}
+.talk-btn:hover,
+.primary-btn:hover,
+.secondary-btn:hover,
+.mail-button:hover {
+  transform: translateY(-3px);
+}
+.text-link:hover,
+.contact-strip a:hover,
+.meta-item a:hover {
+  color: var(--green);
+}
+.text-link:hover span { display: inline-block; transform: translateX(5px); }
+.project-card:hover,
+.tool-card:hover { transform: translateY(-7px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-link, .theme-toggle, .mobile-menu, .talk-btn,
+  .primary-btn, .secondary-btn, .text-link, .project-arrow,
+  .contact-strip a, .meta-item a, .mail-button,
+  .tool-card, .project-card, .about-card, .skills-card, .glass-card {
+    transition: none !important;
+  }
+}
